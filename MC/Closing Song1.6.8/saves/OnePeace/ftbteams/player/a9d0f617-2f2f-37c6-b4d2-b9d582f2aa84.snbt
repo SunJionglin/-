@@ -1,0 +1,17 @@
+{
+	id: "a9d0f617-2f2f-37c6-b4d2-b9d582f2aa84"
+	type: "player"
+	player_name: "SUN"
+	ranks: {
+		a9d0f617-2f2f-37c6-b4d2-b9d582f2aa84: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "SUN"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF59A8"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

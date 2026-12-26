@@ -20,7 +20,7 @@
 | `DL2/` | 消逝的光芒 2 | Goldberg 版 `remote`、`stats`、成就和配置 | 是 | `%APPDATA%\Goldberg SteamEmu Saves\534380` |
 | `F4/` | 辐射 4 | 4 个槽位的 `.fos` + `.f4se` 成对存档 | 是 | `%USERPROFILE%\Documents\My Games\Fallout4\Saves` |
 | `最后生还者/` | 最后生还者 | `savedata/SAVEFILE*` 共 10 组 | 是 | 对应安装版本的 `savedata` 目录（先确认版本与路径） |
-| `MC/` | Minecraft 四个版本的 `saves` | 世界存档备份；ATM10 单包约 5.2 GiB | **否，本地保留** | 对应启动器版本的 `saves` 目录 |
+| `MC/` | Minecraft | **最新可玩世界**：Closing Song 1.6.8 的 `OnePeace`（91.21 MiB）；另有三个版本的旧世界仅本地保留 | **最新世界：是**；大型/旧世界：否 | 对应启动器版本的 `saves` 目录 |
 
 根目录的 `SHA256SUMS.txt` 记录 Git 已收录文件的 SHA-256；`F4/SHA256SUMS.txt` 是原 F4 文件夹自带的局部清单，两者可以互相复核。
 
@@ -110,7 +110,7 @@ C:\Users\Sunset\AppData\Local\Pearl Abyss\CD\save\
 - 最后写入：2026-07-01。
 - 原说明没有记录源路径；恢复前先确认本机游戏版本对应的 `savedata` 路径。操作时先备份现有目录，再整体复制相应 `SAVEFILE*` 文件夹，不要只挑其中一个文件。
 
-### 7. MC（Minecraft 四个版本的 saves）
+### 7. MC（Minecraft 最新存档已上传；旧世界本地保留）
 
 来源：`D:\Study\.minecraft\versions\<版本>\saves`，在清理旧 `.minecraft` 前按版本完整复制并做过哈希比对；详见 `MC/说明.txt`。
 
@@ -121,7 +121,11 @@ C:\Users\Sunset\AppData\Local\Pearl Abyss\CD\save\
 | `neoforge-21.1.265` | `新的世界`、`维度` | 715.11 MiB |
 | `neoforge-26.3.0.64-beta` | `Demo_World`、`新的世界`、`新的世界 (1)` | 172.45 MiB |
 
-**为什么不进 Git：** MC 世界合计约 6.1 GiB，远超 GitHub 普通仓库的推荐容量和单文件限制，LFS 免费额度也不足以承载。本仓库只跟踪 `MC/说明.txt`，四个世界存档仍保存在本机 `MC/`；换电脑时请单独用移动硬盘/网盘复制 `MC/<版本>/saves`。恢复时把对应版本的 `saves` 文件夹放回 PCL 使用的 `.minecraft\versions\<版本>\` 下即可（PCL 仍在 `D:\Study\Plain Craft Launcher 2.exe`，数据在 `D:\Study\PCL\`）。
+**已上传的最新世界：** 读取各世界 `level.dat` 的 `Data.LastPlayed` 后比对，`Closing Song1.6.8\saves\OnePeace` 的最后游玩时间是 **2026-12-04 13:33:26**，晚于 ATM10 的 `My`（2026-12-03 17:22:01）及其他旧世界，是四个版本里最新的可玩存档。它共 177 个文件、91.21 MiB，单文件最大约 8.34 MiB，直接用普通 Git 完整入库（未使用 LFS）。
+
+**大型/旧世界为什么不全部进 Git：** 四个版本的 MC 世界合计约 6.1 GiB，其中 ATM10 的 `My` 单独就约 5.2 GiB，远超 GitHub 普通仓库推荐容量及单文件限制，LFS 免费额度也不足以承载。因此仓库只上传了最新的 `MC/Closing Song1.6.8/saves/OnePeace/`；`All the Mods 10 - ATM10`、`neoforge-21.1.265`、`neoforge-26.3.0.64-beta` 三个本地目录被 `.gitignore` 排除，只留在原电脑 `D:\Study\杂\存档\MC\`。换电脑时若需要这些旧世界，请单独用移动硬盘/网盘复制对应版本的 `saves`。
+
+**恢复 OnePeace：** 退出 Minecraft/PCL → 备份目标版本现有 `saves` → 将仓库中的 `MC/Closing Song1.6.8/saves/OnePeace/` 整个文件夹放回 PCL 使用的 `.minecraft\versions\Closing Song1.6.8\saves\` → 用该版本启动器配置进入存档。`session.lock` 与 `level.dat` 都在完整备份中；若恢复时游戏提示世界被占用，先确认已完全退出该游戏版本。
 
 ## 四、完整性校验
 

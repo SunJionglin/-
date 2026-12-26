@@ -1,0 +1,17 @@
+{
+	id: "00000000-0000-3003-998f-501bcc516462"
+	type: "player"
+	player_name: "SUN"
+	ranks: {
+		00000000-0000-3003-998f-501bcc516462: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "SUN"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFC2"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

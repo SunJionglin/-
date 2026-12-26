@@ -1,6 +1,8 @@
-# GitHub 单文件 100 MiB / 仓库容量限制：Minecraft 世界存档保留在本机，不入 Git。
-/MC/*
-!/MC/说明.txt
+# Minecraft：GitHub 只收录最新且体积适中的一个世界（Closing Song 的 OnePeace，约 91 MiB）。
+# 其余大型/旧世界继续本地保留；以下目录明确排除，避免误传 5 GiB 的 ATM10。
+/MC/All the Mods 10 - ATM10/
+/MC/neoforge-21.1.265/
+/MC/neoforge-26.3.0.64-beta/
 
 # Crimson Desert 的模组运行备份、整合包安装暂存不属于游戏存档，且可能包含登录凭据。
 /Crimson Desert/mod-backups/

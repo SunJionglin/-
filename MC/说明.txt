@@ -11,3 +11,9 @@ MC 世界存档备份（2026-12-13 清理 D:\Study\.minecraft 前复制）
 
 PCL 启动器仍在 D:\Study\Plain Craft Launcher 2.exe（数据在 D:\Study\PCL\）。
 删除的只是游戏本体/模组/资源文件（.minecraft 39 GB），可随时用 PCL 重新下载。
+
+Git 备份更新（2026-12-27）：
+  按各世界 level.dat 的实际 LastPlayed 与文件时间挑选，最新可玩世界是
+  Closing Song1.6.8 / OnePeace，最后游玩 2026-12-04 13:33:26。
+  该世界共 177 个文件、约 91.21 MiB，已完整收入 Git 仓库。
+  其余三个版本的旧世界仍只保存在本机 MC 目录，不纳入 Git。
