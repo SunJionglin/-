@@ -1,0 +1,15 @@
+# GitHub 单文件 100 MiB / 仓库容量限制：Minecraft 世界存档保留在本机，不入 Git。
+/MC/*
+!/MC/说明.txt
+
+# Crimson Desert 的模组运行备份、整合包安装暂存不属于游戏存档，且可能包含登录凭据。
+/Crimson Desert/mod-backups/
+/Crimson Desert/modpack-2.07.03-staging/
+
+# 不纳入版本控制的本地临时文件
+*.tmp
+*.part
+*.crdownload
+Thumbs.db
+desktop.ini
+~$*

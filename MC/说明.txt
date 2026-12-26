@@ -1,0 +1,13 @@
+MC 世界存档备份（2026-12-13 清理 D:\Study\.minecraft 前复制）
+来源: D:\Study\.minecraft\versions\<版本>\saves
+说明: 各版本完整 saves 目录，哈希校验一致；还原时把对应版本文件夹拷回
+      .minecraft\versions\<版本>\saves 即可。
+
+版本目录对照:
+  All the Mods 10 - ATM10   -> 原版本名 "All the Mods 10 - ATM10"（My 世界，5.2 GB）
+  Closing Song1.6.8         -> 原版本名 "Closing Song1.6.8"（OnePeace）
+  neoforge-21.1.265         -> 原版本名 "neoforge-21.1.265"（新的世界、维度）
+  neoforge-26.3.0.64-beta   -> 原版本名 "neoforge-26.3.0.64-beta"（Demo_World、新的世界、新的世界 (1)）
+
+PCL 启动器仍在 D:\Study\Plain Craft Launcher 2.exe（数据在 D:\Study\PCL\）。
+删除的只是游戏本体/模组/资源文件（.minecraft 39 GB），可随时用 PCL 重新下载。

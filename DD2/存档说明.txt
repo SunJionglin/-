@@ -1,0 +1,8 @@
+Dragon's Dogma 2（龙之信条2）存档快照
+备份时间：2026-12-26 20:55（Asia/Shanghai）
+来源：C:\Users\Public\Documents\Steam\RUNE\2054970
+存档位置由游戏目录 Steam\steam_emu.ini 指向该 RUNE 目录。
+这里是来源 2054970 目录的完整镜像（含 remote\win64_save 当前存档、local、元数据，以及该目录内原有的 _backup_* 历史子目录）。
+当前主要存档文件：remote\win64_save\data00-1.bin（197820 字节）、data000.bin（560380）、data001Slot.bin（560380）、data004slot.bin（560380）；其中 data00-1.bin 与 data004slot.bin、以及 data000.bin 为 2026-12-26 20:54 最新写入。
+恢复时先退出游戏，再将 2054970 目录的内容放回 C:\Users\Public\Documents\Steam\RUNE\2054970，并先备份届时已有的现档。
+已按用户要求用本快照替换旧 DD2 归档；现在 D:\Study\杂\存档\DD2 即最新进度备份（2026-12-26）。

@@ -1,0 +1,56 @@
+<EngineOptionSave ReflectObjectXMLDataVersion="9" _selectPreset="Custom">
+	<EngineOption Name="_option" Template="/OS_M_Windows::Default.engineoption" _check__videoOption="True" _check__resolutionOption="True" _check__graphicsOption="True" _check__controlsOption="True" _check__audioOption="True" _check__languageOption="True">
+		<EngineOptionVideo Name="_videoOption">
+			<OptionBool Name="_enableFrameGeneration" _localStr="AMD FSR Frame Generation" _descLocalStr="UI_GameSetting_Render_FrameGeneration_FSRDesc" _value="True"/>
+			<OptionStringVector Name="_numFramesToGenerate" _value="2">
+				<Vector Name="_enableGroup" IdBase="1394" isOverrided="true">
+					<removedElements count="3">
+						<elementId value="189741761184137216"/>
+						<elementId value="189741766169067521"/>
+						<elementId value="189741769093545986"/>
+					</removedElements>
+					<OptionStringElement ItemID="1876299631044855154" _value="2" _useValueAsStr="True"/>
+				</Vector>
+			</OptionStringVector>
+			<OptionBool Name="_enableRayReconstruction" _value="True"/>
+			<OptionBool Name="_enableNvidiaReflex" _localStr="UI_GameSetting_Render_AMDAntiLag" _descLocalStr="UI_GameSetting_Render_AMDAntiLagDesc" _value="True"/>
+			<OptionBool Name="_isLinkZoomDistanceRateWithFov" _value="False"/>
+			<OptionInt Name="_screenBlurScale" _value="50"/>
+			<OptionInt Name="_uiMinFontSize" _value="18"/>
+			<OptionStringVector Name="_enableVsync" _value="Off"/>
+			<OptionBool Name="_enableHDR" _value="True"/>
+			<OptionInt Name="_peakLuminance" _value="330"/>
+			<OptionFloat Name="_exposure" _value="1.160000"/>
+			<OptionInt Name="_contrast" _value="51"/>
+		</EngineOptionVideo>
+		<EngineOptionResolution Name="_resolutionOption">
+			<OptionStringVector Name="_upscaleModeSelect" _value="AMD FSR Upscaling 4.1"/>
+			<EnumSelectResolutionScale Name="_upscaleResolution" _select="67%"/>
+		</EngineOptionResolution>
+		<EngineOptionGraphics Name="_graphicsOption">
+			<EnumSelectQualityLevel Name="_modelQualityLevelSelect" _select="Cinematic"/>
+			<EnumSelectQualityLevel Name="_textureQualityLevelSelect" _select="Cinematic"/>
+			<EnumSelectQualityLevel Name="_shadowQualityLevelSelect" _select="Cinematic"/>
+			<OptionBool Name="_enableRaytracedDirectionalLightShadows" _value="True"/>
+			<EnumSelectQualityLevel Name="_lightingQualityLevelSelect" _select="Maximum"/>
+			<EnumSelectQualityLevel Name="_reflectionQualityLevelSelect" _select="Cinematic"/>
+			<EnumSelectQualityLevel Name="_waterQualityLevelSelect" _select="Cinematic"/>
+			<EnumSelectQualityLevel Name="_foliageDensityLevelSelect" _select="Cinematic"/>
+			<EnumSelectQualityLevel Name="_volumetricFogQualityLevelSelect" _select="Cinematic"/>
+			<EnumSelectQualityLevel Name="_effectQualityLevelSelect" _select="Cinematic"/>
+			<EnumSelectQualityLevel Name="_simulationQualityLevelSelect" _select="Cinematic"/>
+			<OptionStringVector Name="_postProcessingQualityLevelSelect" _value="Cinematic"/>
+		</EngineOptionGraphics>
+		<EngineOptionControls Name="_controlsOption">
+			<OptionFloat Name="_mouseSensitivity" _value="0.848000"/>
+			<EnumSelectGamePadPresetOptionType Name="_gamePadPresetOptionType" _select="A"/>
+			<EnumSelectKeyboardMousePresetOptionType Name="_keyboardMousePresetOptionType" _select="A"/>
+		</EngineOptionControls>
+		<EngineOptionLanguage Name="_languageOption">
+			<EnumSelectShowPlayerCharacterMeleeWeaponType Name="_showPlayerCharacterMeleeWeaponType" _select="ShowSelected"/>
+			<EnumSelectShowPlayerCharacterRangedWeaponType Name="_showPlayerCharacterRangedWeaponType" _select="ShowSelected"/>
+		</EngineOptionLanguage>
+	</EngineOption>
+	<EngineOptionSaveVersion Name="_version" _minor="1" _patch="1"/>
+</EngineOptionSave>
+

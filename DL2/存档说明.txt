@@ -1,0 +1,14 @@
+DL2 存档离线副本（Goldberg 版）
+来源: %APPDATA%\Goldberg SteamEmu Saves\534380
+迁移到 Steam 正版时，运行 D:\Study\Dying Light 2\QuickSaveTool\迁移存档到Steam.bat，
+脚本会自动优先使用本副本（学习版原目录删了也没关系）。
+也可手动指定来源：
+  migrate_to_steam.py --source "D:\Study\存档\DL2\remote\out"
+
+目录说明:
+  remote\out\save\save_main_0.sav          主存档
+  remote\out\save\save_main_0_chp000.sbk   检查点备份
+  remote\out\profiles\default.pro          玩家档案
+  achievements.json / stats\                 模拟器成就记录（不迁移到 Steam）
+
+这份副本是 2026-12-11 12:15 在游戏未运行时复制的。

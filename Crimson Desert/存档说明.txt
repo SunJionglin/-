@@ -1,0 +1,8 @@
+Crimson Desert（红色沙漠）最新进度快照
+备份日期：2026-12-25
+来源：C:\Users\Sunset\AppData\Local\Pearl Abyss\CD\save
+当前游戏账号/存档根：764150310
+说明：save\764150310 下为最新游戏进度（slot0/1/2/100/101/102/103，每槽有 lobby.save 与 save.save）；save 顶层含输入和引擎配置。
+原 HSSM 归档未改动：D:\Study\杂\存档\HSSM
+恢复时请先退出游戏，并把这里的 764150310 放回上面的 LocalAppData 存档根；建议先备份当时的现有文件。
+bin64\userdata 下 3023 字节的 94021892990 是十六进制 token，不是角色存档，不应放进 slot。
