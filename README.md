@@ -18,7 +18,8 @@
 | `HSSM/` | 红色沙漠（旧版原始归档） | 2026-09-18 前后的旧版存档及输入/引擎设置 | 是 | 同上；新版/旧版根 ID 见下文 |
 | `DD2/` | 龙之信条 2 | RUNE 模拟器存档目录的完整镜像 | 是 | `C:\Users\Public\Documents\Steam\RUNE\2054970` |
 | `DL2/` | 消逝的光芒 2 | Goldberg 版 `remote`、`stats`、成就和配置 | 是 | `%APPDATA%\Goldberg SteamEmu Saves\534380` |
-| `F4/` | 辐射 4 | 4 个槽位的 `.fos` + `.f4se` 成对存档 | 是 | `%USERPROFILE%\Documents\My Games\Fallout4\Saves` |
+| `F4/` | 辐射 4 | 2026-12-24 普通安装旧档 4 槽位；2026-12-31 新增 MO2 整合包 50 个 `.fos` + `.f4se` 成对存档（位于 `F4/MO2-2026-12-31/`） | 是（仅存档） | 旧档：`%USERPROFILE%\Documents\My Games\Fallout4\Saves`；MO2：对应配置的 `saves` 目录 |
+| `StellarBlade/` | 剑星（Stellar Blade / SBE） | 2026-12-31 账号 `76561197960285355` 的完整 `SaveGames` 存档目录，17 个 `.sav` | 是（仅存档） | `%LOCALAPPDATA%\SB\Saved\SaveGames\76561197960285355` |
 | `最后生还者/` | 最后生还者 | `savedata/SAVEFILE*` 共 10 组 | 是 | 对应安装版本的 `savedata` 目录（先确认版本与路径） |
 | `MC/` | Minecraft | **最新可玩世界**：Closing Song 1.6.8 的 `OnePeace`（91.21 MiB）；另有三个版本的旧世界仅本地保留 | **最新世界：是**；大型/旧世界：否 | 对应启动器版本的 `saves` 目录 |
 
@@ -99,18 +100,26 @@ C:\Users\Sunset\AppData\Local\Pearl Abyss\CD\save\
 ### 5. F4（辐射 4）
 
 - 原位置：`%USERPROFILE%\Documents\My Games\Fallout4\Saves`
-- 归档：4 个槽位、8 个文件（`Autosave1`、`Autosave2`、`Autosave3`、`Save1`），约 22.9 MB。
+- 2026-12-24 旧档归档在 `F4/` 顶层：4 个槽位、8 个文件（`Autosave1`、`Autosave2`、`Autosave3`、`Save1`），约 22.9 MB。
+- 2026-12-31 新增 `F4/MO2-2026-12-31/`：来自 `D:\Study\Fallout4RadBasePack` 的 MO2 配置存档及历史存档备份，共 50 个文件、166,290,643 字节。当前使用配置为 `Author-Ultra-Clean`，最新进度为 2026-12-30 21:09:24 的 `Autosave1`；同时保留 `Author-High-Clean` 与 12 月 27 日历史备份。
 - `.fos` 是本体的角色进度，同名 `.f4se` 是 F4SE 协同数据；**必须成对保留、成对恢复**。
-- 恢复：退出游戏 → 备份当前 Saves → 将 `.fos` 与 `.f4se` 原文件名复制到 Saves → 用匹配的整合包/F4SE 版本启动。
-- 每个槽位、大小、哈希见 `F4/README.md` 和 `F4/SHA256SUMS.txt`。
+- 恢复：退出游戏和 MO2 → 备份当前存档 → 旧档把 `.fos` 与 `.f4se` 复制到 `%USERPROFILE%\Documents\My Games\Fallout4\Saves`；MO2 快照则按 `F4/MO2-2026-12-31/README.md` 复制回对应配置的 `saves` 目录 → 用匹配的整合包/F4SE 版本启动。两套存档角色 ID 不同，不要混用。
+- 旧档清单见 `F4/README.md` 和 `F4/SHA256SUMS.txt`；新快照清单见 `F4/MO2-2026-12-31/SHA256SUMS.txt`。
 
-### 6. 最后生还者
+### 6. StellarBlade（剑星 / SBE）
+
+- 原位置：`%LOCALAPPDATA%\SB\Saved\SaveGames\76561197960285355`；账号 ID 为 `76561197960285355`，游戏 Steam AppID 为 `3489700`。
+- 归档：`StellarBlade/SaveGames/76561197960285355/`，是原账号目录的完整镜像，共 17 个 `.sav`、6,079,210 字节。包含 `StellarBladeSave00.sav`、最新的 `StellarBladeSave01.sav`（最后写入 2026-12-31 19:55:42）、`StellarBladeSetting.sav`、`Backup/` 下三个自动备份，以及 11 个 Mod 槽位/设置存档。
+- 恢复：退出游戏 → 备份现有账号目录 → 将 `StellarBlade/SaveGames/76561197960285355` 整个复制回 `%LOCALAPPDATA%\SB\Saved\SaveGames\` → 启动检查。带 Mod 名称的 `.sav` 需要匹配的 Mod 环境，Mod 二进制未归档。
+- 说明与校验方法见 `StellarBlade/README.md` 和 `StellarBlade/SHA256SUMS.txt`。
+
+### 7. 最后生还者
 
 - 归档：`最后生还者/savedata/SAVEFILE00` … `SAVEFILE06`、`SAVEFILE0A`、`SAVEFILE0P`、`SAVEFILE5A`，共 10 组、30 个文件，约 38.2 MiB。
 - 最后写入：2026-07-01。
 - 原说明没有记录源路径；恢复前先确认本机游戏版本对应的 `savedata` 路径。操作时先备份现有目录，再整体复制相应 `SAVEFILE*` 文件夹，不要只挑其中一个文件。
 
-### 7. MC（Minecraft 最新存档已上传；旧世界本地保留）
+### 8. MC（Minecraft 最新存档已上传；旧世界本地保留）
 
 来源：`D:\Study\.minecraft\versions\<版本>\saves`，在清理旧 `.minecraft` 前按版本完整复制并做过哈希比对；详见 `MC/说明.txt`。
 
